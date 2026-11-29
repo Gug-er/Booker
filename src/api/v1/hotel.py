@@ -1,6 +1,7 @@
 from datetime import date
 
 from fastapi import APIRouter, Body, Query
+from fastapi_cache.decorator import cache
 
 from src.schemas.hotel import HotelSchema, HotelAdd, HotelPatch
 from src.api.deps.pagination import PaginationDep
@@ -32,6 +33,7 @@ async def add_hotel(
 
 
 @router.get("")
+@cache(expire=10)
 async def get_hotels(
     db: DBDep,
     pagination: PaginationDep,
@@ -53,6 +55,7 @@ async def get_hotels(
 
 
 @router.get("/{hotel_id}")
+@cache(expire=10)
 async def get_hotel_by_id(
     db: DBDep, 
     hotel_id: int

@@ -1,5 +1,7 @@
-from fastapi import APIRouter, Body, Query
 from datetime import date
+
+from fastapi import APIRouter, Body, Query
+from fastapi_cache.decorator import cache
 
 from src.schemas.room import RoomSchema, RoomAdd, RoomRequestAdd, RoomRequestPatch, RoomPatch
 from src.schemas.facility import RoomFacilityAdd
@@ -11,6 +13,7 @@ router = APIRouter(prefix="/hotel", tags=["rooms"])
 
 
 @router.get("/rooms")
+@cache(expire=10)
 async def get_rooms(
     db: DBDep,
     date_from: date = Query(
@@ -59,6 +62,7 @@ async def add_room(
 
 
 @router.get("/{hotel_id}/rooms/{room_id}")
+@cache(expire=10)
 async def get_room_by_id(
     db: DBDep,
     hotel_id: int, 

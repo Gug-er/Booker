@@ -9,11 +9,7 @@ from alembic import context
 
 from src.config import settings
 from src.db import Base
-from src.models.hotel import HotelModel
-from src.models.room import RoomModel
-from src.models.user import UserModel
-from src.models.booking import BookingModel
-from src.models.facility import FacilityModel
+from src.models import *
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

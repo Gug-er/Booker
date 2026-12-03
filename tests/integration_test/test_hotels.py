@@ -1,5 +1,4 @@
 from src.schemas.hotel import HotelAdd
-from src.api.deps.database import DBDep
 
 
 

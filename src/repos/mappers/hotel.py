@@ -1,7 +1,6 @@
-from src.repos.mappers.base import DataMapper
 from src.models.hotel import HotelModel
+from src.repos.mappers.base import DataMapper
 from src.schemas.hotel import HotelSchema
-
 
 
 class HotelDataMapper(DataMapper):

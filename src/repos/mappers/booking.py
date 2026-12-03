@@ -1,7 +1,6 @@
-from src.repos.mappers.base import DataMapper
 from src.models.booking import BookingModel
+from src.repos.mappers.base import DataMapper
 from src.schemas.booking import BookingSchema
-
 
 
 class BookingDataMapper(DataMapper):

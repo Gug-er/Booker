@@ -1,8 +1,12 @@
+import typing
+
+from sqlalchemy import ForeignKey, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-from sqlalchemy import String, ForeignKey
 
 from src.db import Base
 
+if typing.TYPE_CHECKING:
+    from src.models.room import RoomModel
 
 
 class FacilityModel(Base):
@@ -12,8 +16,7 @@ class FacilityModel(Base):
     name: Mapped[str] = mapped_column(String(100))
 
     rooms: Mapped[list["RoomModel"]] = relationship(
-        back_populates="facilities",
-        secondary="room_facilities"
+        back_populates="facilities", secondary="room_facilities"
     )
 
 

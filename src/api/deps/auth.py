@@ -1,8 +1,8 @@
 from typing import Annotated
-from fastapi import Depends, Request, HTTPException
+
+from fastapi import Depends, HTTPException, Request
 
 from src.services.auth import AuthService
-
 
 
 def get_token(request: Request) -> str:
@@ -17,5 +17,6 @@ def get_user_id_from_token(token: str = Depends(get_token)) -> int:
     data = AuthService().decode_access_token(token)
     user_id = data["user_id"]
     return user_id
+
 
 UserDep = Annotated[int, Depends(get_user_id_from_token)]

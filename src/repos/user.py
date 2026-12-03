@@ -1,16 +1,14 @@
 from pydantic import EmailStr
 from sqlalchemy import select
 
-from src.repos.base import BaseRepository
 from src.models.user import UserModel
+from src.repos.base import BaseRepository
 from src.repos.mappers.user import UserDataMapper, UserHashedPasswordDataMapper
-
 
 
 class UserRepository(BaseRepository):
     model = UserModel
     mapper = UserDataMapper
-
 
     async def get_user_by_email(self, email: EmailStr):
         query = select(self.model).filter_by(email=email)

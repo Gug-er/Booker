@@ -1,12 +1,12 @@
 from datetime import date
-from pydantic import BaseModel, ConfigDict
 
+from pydantic import BaseModel, ConfigDict
 
 
 class BookingSchema(BaseModel):
     booking_id: int
     user_id: int
-    room_id : int
+    room_id: int
     date_from: date
     date_to: date
     price: int
@@ -23,6 +23,6 @@ class BookingAdd(BaseModel):
 
 
 class BookingRequestAdd(BaseModel):
-    room_id : int
+    room_id: int
     date_from: date
     date_to: date

@@ -1,7 +1,6 @@
 from pydantic import BaseModel, ConfigDict
 
 
-
 class FacilitySchema(BaseModel):
     id: int
     name: str

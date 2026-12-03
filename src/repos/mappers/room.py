@@ -1,7 +1,6 @@
-from src.repos.mappers.base import DataMapper
 from src.models.room import RoomModel
+from src.repos.mappers.base import DataMapper
 from src.schemas.room import RoomSchema, RoomWithRels
-
 
 
 class RoomDataMapper(DataMapper):

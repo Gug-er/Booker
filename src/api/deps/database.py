@@ -1,9 +1,9 @@
-from fastapi import Depends
 from typing import Annotated
+
+from fastapi import Depends
 
 from src.db import async_session_maker
 from src.utils.db_manager import DBManager
-
 
 
 async def get_db():

@@ -1,10 +1,10 @@
 from datetime import date
+
+from sqlalchemy import ForeignKey
 from sqlalchemy.ext.hybrid import hybrid_property
 from sqlalchemy.orm import Mapped, mapped_column
-from sqlalchemy import ForeignKey 
 
 from src.db import Base
-
 
 
 class BookingModel(Base):

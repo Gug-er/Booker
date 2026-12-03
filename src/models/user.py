@@ -3,7 +3,6 @@ from sqlalchemy.orm import Mapped, mapped_column
 from src.db import Base
 
 
-
 class UserModel(Base):
     __tablename__ = "users"
 

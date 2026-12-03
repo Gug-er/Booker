@@ -1,24 +1,22 @@
 from pydantic import BaseModel, ConfigDict
-from typing import Optional
-
 
 
 class HotelSchema(BaseModel):
     hotel_id: int
     name: str
     location: str
-    description: Optional[str] = None
+    description: str | None = None
 
     model_config = ConfigDict(from_attributes=True)
 
 
 class HotelPatch(BaseModel):
-    name: Optional[str] = None
-    location: Optional[str] = None
-    description: Optional[str] = None
+    name: str | None = None
+    location: str | None = None
+    description: str | None = None
 
 
 class HotelAdd(BaseModel):
     name: str
     location: str
-    description: Optional[str] = None
+    description: str | None = None

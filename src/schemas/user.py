@@ -1,7 +1,6 @@
 from pydantic import BaseModel, ConfigDict, EmailStr
 
 
-
 class UserSchema(BaseModel):
     user_id: int
     email: EmailStr

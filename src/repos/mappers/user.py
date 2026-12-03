@@ -1,7 +1,6 @@
-from src.repos.mappers.base import DataMapper
 from src.models.user import UserModel
-from src.schemas.user import UserSchema, UserHashedPassword
-
+from src.repos.mappers.base import DataMapper
+from src.schemas.user import UserHashedPassword, UserSchema
 
 
 class UserDataMapper(DataMapper):

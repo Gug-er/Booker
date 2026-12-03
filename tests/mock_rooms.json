@@ -1,0 +1,30 @@
+[
+    {
+        "hotel_id": 1,
+        "title": "Upgraded with ocean view",
+        "description": "Beautiful view",
+        "price": 2500,
+        "quantity": 5
+    },
+    {
+        "hotel_id": 1,
+        "title": "Delux plus",
+        "description": "Best room in the hotel",
+        "price": 2200,
+        "quantity": 10
+    },
+    {
+        "hotel_id": 2,
+        "title": "2-person room",
+        "description": "Spaceous",
+        "price": 400,
+        "quantity": 15
+    },
+    {
+        "hotel_id": 3,
+        "title": "3-person room",
+        "description": null,
+        "price": 450,
+        "quantity": 8
+    }
+]

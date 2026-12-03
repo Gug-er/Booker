@@ -1,6 +1,7 @@
 .venv
 
 .env
+.env_test
 
 __pycache__
 .DS_Store

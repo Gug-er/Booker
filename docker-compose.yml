@@ -1,0 +1,15 @@
+services:
+  booker_backend_service:
+    container_name: 'booker_backend'
+    build:
+      context: .
+    ports:
+      - "5599:8000"
+    networks:
+      - booker_network
+    env_file:
+      - .env
+
+networks:
+  booker_network:
+    external: true

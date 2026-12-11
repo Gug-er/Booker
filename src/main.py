@@ -36,4 +36,4 @@ app.include_router(booking_router)
 app.include_router(facility_router)
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", reload=True)
+    uvicorn.run("main:app", host="0.0.0.0", reload=True)

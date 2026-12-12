@@ -2,13 +2,14 @@ import redis.asyncio as redis
 
 
 class RedisConnector:
-    def __init__(self, host: str, port: int):
+    def __init__(self, host: str, port: int, password: str):
         self.host = host
         self.port = port
+        self.password = password
         self.redis = None
 
     async def connect(self):
-        self.redis = await redis.Redis(host=self.host, port=self.port)
+        self.redis = await redis.Redis(host=self.host, port=self.port, password=self.password)
 
     async def set(self, key: str, value: str, expire: int | None = None):
         if expire:
